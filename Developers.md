@@ -1,2 +1,2 @@
 This project is maintained by:
-* **JamieC ** (blala@blabla.com)
+* <b> JamieC </b> (blala@blabla.com)
